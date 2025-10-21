@@ -1,0 +1,22 @@
+package pedidos.productos.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import pedidos.modelo.entities.Categoria;
+import pedidos.modelo.repository.CategoriaRepository;
+
+@Service //clase es de un componente de java
+public class CategoriaServiceImplDataJpaMy5 implements CategoriaService {
+	//se apoya en
+	@Autowired
+	private CategoriaRepository categoriaRepository;
+
+	@Override
+	public Categoria buscarUna(int idCategoria) {
+		// TODO Auto-generated method stub
+		return categoriaRepository.findById(idCategoria).orElse(null);
+		
+	}
+
+}

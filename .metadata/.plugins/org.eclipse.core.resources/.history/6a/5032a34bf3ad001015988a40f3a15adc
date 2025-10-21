@@ -1,0 +1,39 @@
+package pedidos.restcontroller;
+
+
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+
+import pedidos.modelo.entities.Producto;
+
+
+import pedidos.productos.service.ProductoService;
+
+
+@RestController
+@RequestMapping("/productos")
+public class ProductoRestController {
+	
+	@Autowired
+	private ProductoService productoService;
+	
+	@GetMapping("/{idProducto}")
+	public Producto uno(@PathVariable int idproducto) {
+		return productoService.buscarUna(idproducto);
+	}
+	
+	@GetMapping("/")
+	List<Producto> todas(){
+		return productoService.findAll();
+		
+	}
+	
+
+}

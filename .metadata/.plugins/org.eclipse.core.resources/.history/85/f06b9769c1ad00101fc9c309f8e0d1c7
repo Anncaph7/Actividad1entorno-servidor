@@ -1,0 +1,5 @@
+package pedidos.modelo.repository;
+
+public interface ProductoRepository {
+
+}

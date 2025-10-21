@@ -1,0 +1,21 @@
+package pedidos.productos.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import pedidos.modelo.entities.Producto;
+import pedidos.modelo.repository.ProductoRepository;
+
+@Service
+public class ProductoServiceImplDataJpaMy5 implements ProductoService {
+	
+	@Autowired
+	private ProductoRepository productoRepository;
+
+	@Override
+	public Producto buscarUna(int idProducto) {
+		// TODO Auto-generated method stub
+		return productoRepository.findById(idProducto).orElse(null);
+	}
+
+}

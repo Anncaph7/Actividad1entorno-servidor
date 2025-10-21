@@ -1,0 +1,5 @@
+package pedidos.productos.service;
+
+public interface ProductoService {
+
+}

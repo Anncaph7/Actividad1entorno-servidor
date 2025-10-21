@@ -1,0 +1,61 @@
+package pedidos.productos.service;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import pedidos.modelo.entities.Categoria;
+import pedidos.modelo.repository.CategoriaRepository;
+
+@Service //clase es de un componente de java
+public class CategoriaServiceImplDataJpaMy5 implements CategoriaService {
+	//se apoya en
+	@Autowired
+	private CategoriaRepository categoriaRepository;
+
+	@Override
+	public Categoria buscarUna(int idCategoria) {
+		// TODO Auto-generated method stub
+		return categoriaRepository.findById(idCategoria).orElse(null);
+		
+	}
+
+	@Override
+	public List<Categoria> findAll() {
+		// TODO Auto-generated method stub
+		return categoriaRepository.findAll();
+	}
+
+	@Override
+	public Categoria findById(String cif) {
+		// TODO Auto-generated method stub
+		return categoriaRepository.findByCif(cif);
+				
+	}
+
+	@Override
+	public Categoria insertOne(Categoria categoria) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Categoria updateOne(Categoria categoria) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public int deleteById(String cif) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+	@Override
+	public int deleteCategoria(Categoria categoria) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+}

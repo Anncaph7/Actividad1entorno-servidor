@@ -1,0 +1,9 @@
+package pedidos.productos.service;
+
+import pedidos.modelo.entities.Categoria;
+
+public interface CategoriaService {
+	
+	Categoria buscarUna(int idCategoria);
+
+}

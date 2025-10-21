@@ -1,0 +1,19 @@
+package pedidos.productos.service;
+
+import java.util.List;
+
+import pedidos.modelo.entities.Producto;
+
+public interface ProductoService {
+	
+	Producto buscarUna(int idProducto);
+	List<Producto> buscarPorCategoria(int idCategoria);
+	
+	List<Producto> findAll();
+	Producto findById(String cif);
+	Producto insertOne(Producto producto);
+	Producto updateOne(Producto producto);
+	int deleteById(String cif);
+	int deleteProducto(Producto prodcuto);
+
+}

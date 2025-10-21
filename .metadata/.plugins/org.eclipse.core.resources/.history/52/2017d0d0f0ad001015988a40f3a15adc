@@ -1,0 +1,56 @@
+package pedidos.productos.service;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import pedidos.modelo.entities.Producto;
+import pedidos.modelo.repository.ProductoRepository;
+
+@Service
+public class ProductoServiceImplDataJpaMy5 implements ProductoService {
+	
+	@Autowired
+	private ProductoRepository productoRepository;
+
+	@Override
+	public Producto buscarUna(int idProducto) {
+		// TODO Auto-generated method stub
+		return productoRepository.findById(idProducto).orElse(null);
+	}
+
+	@Override
+	public List<Producto> buscarPorCategoria(int idCategoria) {
+		// TODO Auto-generated method stub
+		return productoRepository.buscarPorCategoria(idCategoria);
+	}
+
+	@Override
+	public List<Producto> findAll() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+
+	@Override
+	public Producto insertOne(Producto producto) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Producto updateOne(Producto producto) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public int deleteProducto(Producto producto) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+	
+
+}

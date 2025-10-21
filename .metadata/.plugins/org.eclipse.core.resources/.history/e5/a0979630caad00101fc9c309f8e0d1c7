@@ -1,0 +1,26 @@
+package pedidos.restcontroller;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.RestController;
+
+import pedidos.modelo.entities.Producto;
+import pedidos.productos.service.ProductoService;
+
+@RestController
+public class ProductoRestController {
+	
+	@Autowired
+	private ProductoService productoService;
+	
+	@GetMapping("/porfamilia{idProducto}")
+	public List<Producto>  porFamilia (@PathVariable int idCategoria){
+		return productoService.buscarPorCategoria(idCategoria);
+	}
+	
+	
+
+}

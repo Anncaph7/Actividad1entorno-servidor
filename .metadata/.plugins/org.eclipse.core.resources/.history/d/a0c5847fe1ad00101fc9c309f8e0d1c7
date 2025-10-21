@@ -1,0 +1,52 @@
+package pedidos.productos.service;
+
+import java.util.List;
+
+import pedidos.modelo.entities.Usuario;
+
+public class UsuarioServiceImplDataJpaMy5 implements UsuarioService {
+
+	@Override
+	public Usuario buscarUna(int idUsuario) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<Usuario> findAll() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Usuario findById(String cif) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Usuario insertOne(Usuario usuario) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Usuario updateOne(Usuario usuario) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public int deleteById(String cif) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+	@Override
+	public int deleteUsuario(Usuario usuario) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+	
+
+}

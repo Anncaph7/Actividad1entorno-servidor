@@ -1,0 +1,9 @@
+package pedidos.productos.service;
+
+import pedidos.modelo.entities.Producto;
+
+public interface ProductoService {
+	
+	Producto buscarUna(int idProducto);
+
+}

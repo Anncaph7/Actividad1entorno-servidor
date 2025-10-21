@@ -1,0 +1,12 @@
+package pedidos.modelo.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import pedidos.modelo.entities.Producto;
+
+public interface ProductoRepository extends JpaRepository<Producto, Integer> {
+	
+	//"Select * from productos where id_categoria = ?"
+	@Query("from Producto p where p.categoria.idCategoria = ?1")
+
+}
